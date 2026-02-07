@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyndryl Recruitment Hub</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+            margin-top: 30px;
+        }
+
+        h1 {
+            font-size: 3.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+            letter-spacing: 2px;
+        }
+
+        .tagline {
+            font-size: 1.3em;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .card-header {
+            padding: 25px;
+            color: white;
+            font-weight: bold;
+            font-size: 1.2em;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100px;
+            text-align: center;
+        }
+
+        .card-1 { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-2 { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+        .card-3 { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+        .card-4 { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+        .card-5 { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
+
+        .card-body {
+            padding: 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .description {
+            font-size: 0.95em;
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.6;
+            flex-grow: 1;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            text-align: center;
+            transition: all 0.3s ease;
+            margin-top: auto;
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn-2 {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        }
+
+        .btn-2:hover {
+            box-shadow: 0 5px 15px rgba(245, 87, 108, 0.4);
+        }
+
+        .btn-3 {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+        }
+
+        .btn-3:hover {
+            box-shadow: 0 5px 15px rgba(79, 172, 254, 0.4);
+        }
+
+        .btn-4 {
+            background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+        }
+
+        .btn-4:hover {
+            box-shadow: 0 5px 15px rgba(67, 233, 123, 0.4);
+        }
+
+        .btn-5 {
+            background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+        }
+
+        .btn-5:hover {
+            box-shadow: 0 5px 15px rgba(250, 112, 154, 0.4);
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            padding: 20px;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5em;
+            }
+
+            .tagline {
+                font-size: 1.1em;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🎯 KYNDRYL RECRUITMENT HUB</h1>
+        <p class="tagline">Master Your Interview & Preparation Journey</p>
+    </header>
+
+    <div class="container">
+        <div class="grid">
+            <!-- Card 1: Infrastructure Prep -->
+            <div class="card">
+                <div class="card-header card-1">
+                    Infrastructure Specialist DSA  Prep
+                </div>
+                <div class="card-body">
+                    <p class="description">
+                        Comprehensive technical DSA tracker for Infrastructure Specialist role. Track your progress through essential topics and systems knowledge.
+                    </p>
+                    <a href="index.html" class="btn">Start Learning</a>
+                </div>
+            </div>
+
+            <!-- Card 2: Aptitude Mastery -->
+            <div class="card">
+                <div class="card-header card-2">
+                    Aptitude Mastery Tracker
+                </div>
+                <div class="card-body">
+                    <p class="description">
+                        Focused preparation for quantitative aptitude and logical reasoning. Perfect for mastering pattern recognition and problem-solving skills.
+                    </p>
+                    <a href="i2index.html" class="btn btn-2">Start Learning</a>
+                </div>
+            </div>
+
+            <!-- Card 3: GD Mastery -->
+            <div class="card">
+                <div class="card-header card-3">
+                    Group Discussion Mastery
+                </div>
+                <div class="card-body">
+                    <p class="description">
+                        Master the art of Group Discussions with curated topics, strategies, and communication tips for effective participation.
+                    </p>
+                    <a href="gd.html" class="btn btn-3">Start Learning</a>
+                </div>
+            </div>
+
+            <!-- Card 4: Interview Questions -->
+            <div class="card">
+                <div class="card-header card-4">
+                    The Complete 50 Questions
+                </div>
+                <div class="card-body">
+                    <p class="description">
+                        Essential F2F interview questions covering technical, infrastructure, and HR topics with detailed answers and keywords.
+                    </p>
+                    <a href="interview_questions.html" class="btn btn-4">View Questions</a>
+                </div>
+            </div>
+
+            <!-- Card 5: Recruitment Tracker -->
+            <div class="card">
+                <div class="card-header card-5">
+                    2026 Recruitment Tracker
+                </div>
+                <div class="card-body">
+                    <p class="description">
+                        Track your recruitment journey, applications, interview schedules, and overall progress through the 2026 Kyndryl hiring process.
+                    </p>
+                    <a href="other.html" class="btn btn-5">Track Progress</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Kyndryl Recruitment Hub | Best of luck with your interview preparation!</p>
+    </footer>
+</body>
+</html>

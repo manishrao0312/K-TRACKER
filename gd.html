@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyndryl GD Mastery Tracker</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 900px; margin: 0 auto; padding: 20px; background-color: #f4f7f6; }
+        header { text-align: center; background: #004d99; color: white; padding: 25px; border-radius: 12px; margin-bottom: 25px; }
+        .progress-container { position: sticky; top: 0; background: white; padding: 15px; border-bottom: 3px solid #004d99; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .progress-bar { width: 100%; background-color: #e0e0e0; border-radius: 10px; height: 20px; margin-top: 10px; }
+        #progress-fill { width: 0%; height: 100%; background-color: #28a745; border-radius: 10px; transition: width 0.3s; }
+        section { background: white; margin: 20px 0; padding: 25px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        h2 { color: #004d99; border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        .topic-box { margin-bottom: 20px; padding: 15px; border: 1px solid #e1e4e8; border-radius: 8px; }
+        .topic-header { display: flex; align-items: flex-start; }
+        .topic-header input { margin-right: 15px; margin-top: 6px; transform: scale(1.3); }
+        .topic-title { font-weight: bold; font-size: 1.1em; color: #2c3e50; }
+        .points { margin-top: 10px; padding-left: 40px; font-size: 0.9em; color: #555; }
+        .points li { margin-bottom: 5px; }
+        .completed { text-decoration: line-through; color: #999 !important; }
+        .tag { font-size: 0.75em; padding: 2px 8px; border-radius: 10px; margin-left: 10px; color: white; vertical-align: middle; }
+        .tag-tech { background: #17a2b8; }
+        .tag-infra { background: #6f42c1; }
+        .tag-social { background: #fd7e14; }
+        .home-btn { display: inline-block; padding: 10px 20px; background: #004d99; color: white; text-decoration: none; border-radius: 5px; margin-bottom: 20px; font-weight: 600; transition: background 0.3s; }
+        .home-btn:hover { background: #003366; }
+    </style>
+</head>
+<body>
+
+    <a href="home.html" class="home-btn">← Back to Home</a>
+    <header>
+        <h1>Kyndryl GD Preparation Tracker</h1>
+        <p>Top Topics for Campus Recruitment 2026</p>
+    </header>
+
+    <div class="progress-container">
+        <strong>GD Topics Prepared: <span id="percent">0</span>%</strong>
+        <div class="progress-bar"><div id="progress-fill"></div></div>
+    </div>
+
+    <section>
+        <h2>🚀 Technology & Future Trends</h2>
+        
+        <div class="topic-box">
+            <div class="topic-header">
+                <input type="checkbox" onchange="update()">
+                <span class="topic-title">AI: A Job Creator or a Job Destroyer? <span class="tag tag-tech">Tech</span></span>
+            </div>
+            <ul class="points">
+                <li><strong>Pro-Creator:</strong> AI automates mundane tasks, allowing humans to focus on high-level architecture and AI Engineering.</li>
+                <li><strong>Pro-Destroyer:</strong> Entry-level coding and data entry jobs are at high risk; massive reskilling is needed.</li>
+            </ul>
+        </div>
+
+        <div class="topic-box">
+            <div class="topic-header">
+                <input type="checkbox" onchange="update()">
+                <span class="topic-title">Generative AI in the Enterprise <span class="tag tag-tech">Tech</span></span>
+            </div>
+            <ul class="points">
+                <li>Focus on security and privacy of corporate data (The "Kyndryl" angle).</li>
+                <li>How GenAI helps in automated troubleshooting and code generation.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>🏗️ Infrastructure & Operations</h2>
+        
+        <div class="topic-box">
+            <div class="topic-header">
+                <input type="checkbox" onchange="update()">
+                <span class="topic-title">Cloud Migration: Is it Always the Right Move? <span class="tag tag-infra">Infra</span></span>
+            </div>
+            <ul class="points">
+                <li><strong>Benefits:</strong> Scalability, cost-efficiency, and global reach.</li>
+                <li><strong>Risks:</strong> Data sovereignty, "hidden" cloud costs, and vendor lock-in.</li>
+            </ul>
+        </div>
+
+        <div class="topic-box">
+            <div class="topic-header">
+                <input type="checkbox" onchange="update()">
+                <span class="topic-title">The Role of Cybersecurity in Modern Infrastructure <span class="tag tag-infra">Infra</span></span>
+            </div>
+            <ul class="points">
+                <li>Infrastructure isn't just about servers; it's about making them unhackable.</li>
+                <li>The rise of Zero Trust architecture.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>🌍 General & Social Topics</h2>
+        
+        <div class="topic-box">
+            <div class="topic-header">
+                <input type="checkbox" onchange="update()">
+                <span class="topic-title">Work from Home vs. Office vs. Hybrid <span class="tag tag-social">Social</span></span>
+            </div>
+            <ul class="points">
+                <li>Hybrid provides the best balance of productivity and mental health.</li>
+                <li>Importance of physical collaboration for juniors/freshers to learn.</li>
+            </ul>
+        </div>
+
+        <div class="topic-box">
+            <div class="topic-header">
+                <input type="checkbox" onchange="update()">
+                <span class="topic-title">Sustainability in the IT Industry <span class="tag tag-social">Social</span></span>
+            </div>
+            <ul class="points">
+                <li>Green Data Centers: How companies like Kyndryl reduce carbon footprints.</li>
+                <li>The ethics of high-energy-consuming AI models.</li>
+            </ul>
+        </div>
+    </section>
+
+    <script>
+        function update() {
+            const total = document.querySelectorAll('input[type="checkbox"]').length;
+            const checked = document.querySelectorAll('input[type="checkbox"]:checked').length;
+            const percentage = Math.round((checked / total) * 100);
+            
+            document.getElementById('progress-fill').style.width = percentage + '%';
+            document.getElementById('percent').innerText = percentage;
+
+            document.querySelectorAll('.topic-box').forEach(box => {
+                const check = box.querySelector('input');
+                const title = box.querySelector('.topic-title');
+                const list = box.querySelector('.points');
+                if (check.checked) {
+                    title.classList.add('completed');
+                    list.classList.add('completed');
+                } else {
+                    title.classList.remove('completed');
+                    list.classList.remove('completed');
+                }
+            });
+        }
+    </script>
+</body>
+</html>

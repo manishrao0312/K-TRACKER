@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyndryl Recruitment Tracker 2026</title>
+    <style>
+        :root {
+            --kyndryl-red: #e60000;
+            --dark-bg: #1a1a1a;
+            --card-bg: #2d2d2d;
+            --text-main: #ffffff;
+            --text-dim: #b3b3b3;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--dark-bg);
+            color: var(--text-main);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        header {
+            border-bottom: 3px solid var(--kyndryl-red);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 { margin: 0; color: var(--kyndryl-red); }
+        .stats { display: flex; gap: 20px; margin-top: 10px; font-weight: bold; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .home-btn { display: inline-block; padding: 10px 20px; background: var(--kyndryl-red); color: white; text-decoration: none; border-radius: 5px; margin-bottom: 20px; font-weight: 600; transition: background 0.3s; }
+        .home-btn:hover { background: #b30000; }
+
+        .card {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid var(--kyndryl-red);
+        }
+
+        h2 { margin-top: 0; font-size: 1.2rem; color: var(--kyndryl-red); }
+
+        ul { list-style: none; padding: 0; }
+        li {
+            padding: 8px 0;
+            border-bottom: 1px solid #444;
+            display: flex;
+            align-items: center;
+        }
+
+        li:last-child { border: none; }
+        
+        input[type="checkbox"] {
+            margin-right: 12px;
+            accent-color: var(--kyndryl-red);
+            transform: scale(1.2);
+        }
+
+        .badge {
+            font-size: 0.7rem;
+            background: #444;
+            padding: 2px 6px;
+            border-radius: 4px;
+            margin-left: 8px;
+            text-transform: uppercase;
+        }
+
+        .infra-badge { background: #0066cc; }
+        .tech-badge { background: #6622aa; }
+
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <a href="home.html" class="home-btn">← Back to Home</a>
+    <header>
+        <h1>Kyndryl GD & Interview Tracker</h1>
+        <div class="stats">
+            <span>Progress: 0%</span>
+            <span>Target: Feb 23, 2026</span>
+        </div>
+    </header>
+
+    <div class="grid">
+        <div class="card">
+            <h2>🚀 GD Topics (Tech & Social)</h2>
+            <ul>
+                <li><input type="checkbox"> AI: Job Creator vs Destroyer <span class="badge tech-badge">Tech</span></li>
+                <li><input type="checkbox"> GenAI in Enterprise Privacy <span class="badge tech-badge">Kyndryl Angle</span></li>
+                <li><input type="checkbox"> Cloud Migration Risks <span class="badge infra-badge">Infra</span></li>
+                <li><input type="checkbox"> Hybrid Work vs Culture <span class="badge">Social</span></li>
+                <li><input type="checkbox"> Sustainability in IT <span class="badge">Social</span></li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🏗️ Infrastructure Core (Part 1)</h2>
+            <ul>
+                <li><input type="checkbox"> OSI Model & TCP/UDP</li>
+                <li><input type="checkbox"> DNS, DHCP (DORA), Subnetting</li>
+                <li><input type="checkbox"> Virtualization & Hypervisors</li>
+                <li><input type="checkbox"> Cloud Models (IaaS, PaaS, SaaS)</li>
+                <li><input type="checkbox"> RAID & Active Directory</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>☕ Java & Logic (Part 2)</h2>
+            <ul>
+                <li><input type="checkbox"> OOPs 4 Pillars (Deep Dive)</li>
+                <li><input type="checkbox"> HashMap vs TreeMap Logic</li>
+                <li><input type="checkbox"> Multithreading & GC</li>
+                <li><input type="checkbox"> String Immutability</li>
+                <li><input type="checkbox"> Exception Handling Blocks</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>🐧 OS & Troubleshooting</h2>
+            <ul>
+                <li><input type="checkbox"> Deadlocks & Paging</li>
+                <li><input type="checkbox"> Kernel vs Shell</li>
+                <li><input type="checkbox"> Linux: chmod, top, df -h</li>
+                <li><input type="checkbox"> Scenario: Slow Server Triage</li>
+                <li><input type="checkbox"> Daemon Processes</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>💼 Behavioral & Projects</h2>
+            <ul>
+                <li><input type="checkbox"> Project: F1 Intelligence (Telemetry)</li>
+                <li><input type="checkbox"> Project: Skill Bartering Platform</li>
+                <li><input type="checkbox"> Why Kyndryl? (The Bridge)</li>
+                <li><input type="checkbox"> 5-Year Goal (Architect Path)</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>📊 Aptitude (Quantitative)</h2>
+            <ul>
+                <li><input type="checkbox"> Time, Speed, Distance</li>
+                <li><input type="checkbox"> Blood Relations & Syllogisms</li>
+                <li><input type="checkbox"> Data Interpretation</li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

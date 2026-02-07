@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kyndryl F2F: The Full 50</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; max-width: 1100px; margin: 0 auto; padding: 20px; background-color: #f0f2f5; }
+        .header { background: #000; color: #e20613; padding: 40px; text-align: center; border-radius: 15px; border-bottom: 5px solid #e20613; margin-bottom: 30px; }
+        .category-title { background: #e20613; color: white; padding: 10px 20px; border-radius: 5px; margin-top: 40px; display: inline-block; font-weight: bold; }
+        .qa-container { background: white; margin-top: 15px; padding: 20px; border-radius: 10px; shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        .q { font-weight: bold; color: #004d99; font-size: 1.1em; display: block; margin-bottom: 10px; }
+        .a { border-left: 3px solid #ccc; padding-left: 15px; color: #555; }
+        .keyword { font-weight: bold; color: #e20613; }
+        hr { border: 0; border-top: 1px solid #eee; margin: 20px 0; }
+        .home-btn { display: inline-block; padding: 10px 20px; background: #004d99; color: white; text-decoration: none; border-radius: 5px; margin-bottom: 20px; font-weight: 600; transition: background 0.3s; }
+        .home-btn:hover { background: #003366; }
+    </style>
+</head>
+<body>
+
+    <a href="home.html" class="home-btn">← Back to Home</a>
+    <div class="header">
+        <h1>THE KYNDRYL 50: MASTER INTERVIEW LIST</h1>
+        <p style="color: white;">Comprehensive Answers for Technical, Infra, and HR Rounds</p>
+    </div>
+
+    <div class="category-title">PART 1: NETWORKING & SYSTEMS INFRASTRUCTURE</div>
+    <div class="qa-container">
+        <div class="q">1. What is the role of an Infrastructure Specialist?</div>
+        <div class="a">Managing the <span class="keyword">lifecycle of IT systems</span>—including servers, storage, and networks—to ensure high availability, security, and performance for mission-critical applications.</div>
+        <hr>
+        <div class="q">2. Explain the OSI Model.</div>
+        <div class="a">It's a 7-layer framework: Physical, Data Link, Network, Transport, Session, Presentation, Application. It standardizes communication between different systems.</div>
+        <hr>
+        <div class="q">3. What is the difference between TCP and UDP?</div>
+        <div class="a"><span class="keyword">TCP</span> is reliable and connection-oriented (guarantees data delivery). <span class="keyword">UDP</span> is faster but connectionless (best for video streaming/gaming where some loss is okay).</div>
+        <hr>
+        <div class="q">4. What is a Default Gateway?</div>
+        <div class="a">The node on a network that serves as an access point to another network, usually the <span class="keyword">Router IP</span> that allows local traffic to reach the internet.</div>
+        <hr>
+        <div class="q">5. Explain the concept of DNS.</div>
+        <div class="a">The "Phonebook of the Internet." It translates human names like <span class="keyword">google.com</span> into machine-readable <span class="keyword">IP addresses</span>.</div>
+        <hr>
+        <div class="q">6. What is the DORA process in DHCP?</div>
+        <div class="a"><span class="keyword">Discovery, Offer, Request, Acknowledgment</span>. It is how a client dynamically obtains an IP from a server.</div>
+        <hr>
+        <div class="q">7. What is Subnetting?</div>
+        <div class="a">The practice of dividing a network into two or more smaller networks to improve <span class="keyword">routing efficiency</span> and security.</div>
+        <hr>
+        <div class="q">8. What is a Firewall?</div>
+        <div class="a">A security device that monitors incoming/outgoing traffic and blocks or allows data based on <span class="keyword">security rules</span>.</div>
+        <hr>
+        <div class="q">9. Explain "Ping" and "Traceroute".</div>
+        <div class="a"><span class="keyword">Ping</span> checks if a host is alive. <span class="keyword">Traceroute</span> shows the exact path (hops) the packet takes to reach the destination.</div>
+        <hr>
+        <div class="q">10. What is Virtualization?</div>
+        <div class="a">Using software to create an <span class="keyword">abstraction layer</span> over physical hardware, allowing one physical machine to run multiple Virtual Machines (VMs).</div>
+        <hr>
+        <div class="q">11. What is a Hypervisor?</div>
+        <div class="a">Software that creates and runs VMs. <span class="keyword">Type 1</span> (Bare Metal) runs on hardware. <span class="keyword">Type 2</span> (Hosted) runs on an OS.</div>
+        <hr>
+        <div class="q">12. Explain Cloud Service Models (IaaS, PaaS, SaaS).</div>
+        <div class="a"><span class="keyword">IaaS</span>: Renting hardware (AWS EC2). <span class="keyword">PaaS</span>: Renting a platform to code (Heroku). <span class="keyword">SaaS</span>: Using software over the web (Gmail).</div>
+        <hr>
+        <div class="q">13. What is Active Directory?</div>
+        <div class="a">A Microsoft service that manages <span class="keyword">identities, permissions, and security</span> within a Windows domain environment.</div>
+        <hr>
+        <div class="q">14. What is SSH and what port does it use?</div>
+        <div class="a">Secure Shell, used for encrypted remote login. It uses <span class="keyword">Port 22</span>.</div>
+        <hr>
+        <div class="q">15. What is RAID and why is it used?</div>
+        <div class="a">Redundant Array of Independent Disks. It provides <span class="keyword">data redundancy</span> and performance by spreading data across multiple disks.</div>
+    </div>
+
+    <div class="category-title">PART 2: JAVA & CORE CODING LOGIC</div>
+    <div class="qa-container">
+        <div class="q">16. Why is Java "Write Once, Run Anywhere"?</div>
+        <div class="a">Because it compiles into <span class="keyword">Bytecode</span>, which can be executed on any machine that has a Java Virtual Machine (JVM).</div>
+        <hr>
+        <div class="q">17. Explain the 4 Pillars of OOPs.</div>
+        <div class="a"><span class="keyword">Abstraction</span> (Hiding details), <span class="keyword">Encapsulation</span> (Data binding), <span class="keyword">Inheritance</span> (Reusing code), <span class="keyword">Polymorphism</span> (Same method, different behaviors).</div>
+        <hr>
+        <div class="q">18. String vs. StringBuilder vs. StringBuffer?</div>
+        <div class="a"><span class="keyword">String</span> is immutable. <span class="keyword">StringBuilder</span> is mutable and fast. <span class="keyword">StringBuffer</span> is mutable and thread-safe.</div>
+        <hr>
+        <div class="q">19. What is an Interface in Java?</div>
+        <div class="a">A blueprint of a class that contains only <span class="keyword">abstract methods</span>. It defines "what" a class must do, not "how."</div>
+        <hr>
+        <div class="q">20. Difference between == and .equals()?</div>
+        <div class="a"><span class="keyword">==</span> compares memory references (addresses). <span class="keyword">.equals()</span> compares the actual content/value.</div>
+        <hr>
+        <div class="q">21. What is Exception Handling?</div>
+        <div class="a">A mechanism to handle <span class="keyword">runtime errors</span> using try-catch-finally blocks to prevent the program from crashing.</div>
+        <hr>
+        <div class="q">22. What is a HashMap?</div>
+        <div class="a">A collection that stores data in <span class="keyword">Key-Value pairs</span>. It allows fast retrieval ($O(1)$ average).</div>
+        <hr>
+        <div class="q">23. ArrayList vs. LinkedList?</div>
+        <div class="a"><span class="keyword">ArrayList</span> uses a dynamic array (faster for access). <span class="keyword">LinkedList</span> uses a chain of nodes (faster for insertions/deletions).</div>
+        <hr>
+        <div class="q">24. What is the 'static' keyword?</div>
+        <div class="a">It means the member belongs to the <span class="keyword">class itself</span> rather than instances of the class.</div>
+        <hr>
+        <div class="q">25. What is Multithreading?</div>
+        <div class="a">Executing multiple <span class="keyword">threads</span> simultaneously to perform multiple tasks at once and improve CPU utilization.</div>
+        <hr>
+        <div class="q">26. Final vs. Finally vs. Finalize?</div>
+        <div class="a"><span class="keyword">Final</span>: Constant variable/method. <span class="keyword">Finally</span>: Code block that always runs. <span class="keyword">Finalize</span>: Method called before garbage collection.</div>
+        <hr>
+        <div class="q">27. What is Garbage Collection?</div>
+        <div class="a">The automatic process of <span class="keyword">reclaiming memory</span> by deleting objects that are no longer in use.</div>
+        <hr>
+        <div class="q">28. What is an Abstract Class?</div>
+        <div class="a">A class that cannot be instantiated and can contain both <span class="keyword">abstract and concrete</span> methods.</div>
+        <hr>
+        <div class="q">29. Explain Method Overloading vs Overriding.</div>
+        <div class="a"><span class="keyword">Overloading</span>: Same method name, different parameters (Compile-time). <span class="keyword">Overriding</span>: Child class redefines parent method (Runtime).</div>
+        <hr>
+        <div class="q">30. Can we run a Java program without the main() method?</div>
+        <div class="a">No (not since Java 7). The <span class="keyword">main()</span> method is the entry point of execution.</div>
+    </div>
+
+    <div class="category-title">PART 3: OS, LINUX & TROUBLESHOOTING</div>
+    <div class="qa-container">
+        <div class="q">31. What is a Kernel?</div>
+        <div class="a">The <span class="keyword">core part of the OS</span> that manages hardware resources and communication between software and hardware.</div>
+        <hr>
+        <div class="q">32. Process vs. Thread?</div>
+        <div class="a">A <span class="keyword">Process</span> is an independent execution unit. A <span class="keyword">Thread</span> is a lightweight unit within a process that shares memory.</div>
+        <hr>
+        <div class="q">33. What is a Deadlock?</div>
+        <div class="a">A situation where two or more processes are <span class="keyword">stuck</span> waiting for each other to release resources.</div>
+        <hr>
+        <div class="q">34. How do you check CPU usage in Linux?</div>
+        <div class="a">Using the <span class="keyword">top</span> or <span class="keyword">htop</span> command.</div>
+        <hr>
+        <div class="q">35. What is the command to check disk space in Linux?</div>
+        <div class="a"><span class="keyword">df -h</span> (human-readable format).</div>
+        <hr>
+        <div class="q">36. What is a Shell?</div>
+        <div class="a">A program that acts as an <span class="keyword">interface</span> between the user and the kernel, processing commands.</div>
+        <hr>
+        <div class="q">37. Explain "Paging" in OS.</div>
+        <div class="a">A memory management scheme that breaks physical memory into <span class="keyword">fixed-size blocks</span> (pages) to avoid fragmentation.</div>
+        <hr>
+        <div class="q">38. What is 'chmod' used for?</div>
+        <div class="a">To change <span class="keyword">file permissions</span> (Read, Write, Execute).</div>
+        <hr>
+        <div class="q">39. Scenario: A server is slow. What is the first thing you check?</div>
+        <div class="a">First, check <span class="keyword">resource utilization</span> (CPU/RAM/Disk I/O) using 'top' and 'free -m'. Then check system logs for errors.</div>
+        <hr>
+        <div class="q">40. What is a "Daemon" process?</div>
+        <div class="a">A <span class="keyword">background process</span> that starts at boot and handles specific system tasks (e.g., httpd, sshd).</div>
+    </div>
+
+    <div class="category-title">PART 4: BEHAVIORAL, HR & COMPANY FIT</div>
+    <div class="qa-container">
+        <div class="q">41. Tell me about yourself.</div>
+        <div class="a">Focus on: <span class="keyword">SMVITM Engineering</span> -> Interest in AI/Infra -> Projects (F1 Intel/Skill Barter) -> Internship at Incanto Dynamics.</div>
+        <hr>
+        <div class="q">42. Why Kyndryl?</div>
+        <div class="a">"Kyndryl is the <span class="keyword">largest infrastructure services provider</span>. I want to work on mission-critical systems that run the global economy."</div>
+        <hr>
+        <div class="q">43. What is your biggest strength?</div>
+        <div class="a">Mention your <span class="keyword">adaptability</span> and curiosity to learn, evidenced by your self-study roadmap in AI Engineering.</div>
+        <hr>
+        <div class="q">44. How do you handle conflict in a team?</div>
+        <div class="a">By <span class="keyword">communicating directly</span> and focusing on the shared goal rather than personal differences.</div>
+        <hr>
+        <div class="q">45. Explain your project "F1 Intelligence".</div>
+        <div class="a">Explain how you used <span class="keyword">Gemini AI</span> and <span class="keyword">Three.js</span> to visualize telemetry. Show them you understand end-to-end data flow.</div>
+        <hr>
+        <div class="q">46. Where do you see yourself in 5 years?</div>
+        <div class="a">Growing into a <span class="keyword">Cloud or AI Solutions Architect</span> role, helping enterprises modernize their IT estates.</div>
+        <hr>
+        <div class="q">47. What do you know about "Kyndryl Bridge"?</div>
+        <div class="a">It's Kyndryl's <span class="keyword">open-integration platform</span> that uses AI to give customers real-time visibility into their IT operations.</div>
+        <hr>
+        <div class="q">48. Are you willing to work in rotational shifts?</div>
+        <div class="a">"Yes, I understand that <span class="keyword">24/7 support</span> is the backbone of infrastructure, and I am fully committed to it."</div>
+        <hr>
+        <div class="q">49. What is your weakness?</div>
+        <div class="a">Pick a technical skill you're <span class="keyword">currently learning</span>. Example: "I'm still mastering Docker, but I'm taking a course on it right now."</div>
+        <hr>
+        <div class="q">50. Do you have any questions for us?</div>
+        <div class="a">"What does a day in the life of a successful Infrastructure Specialist look like here?" or "What <span class="keyword">automation tools</span> are currently used in your team?"</div>
+    </div>
+
+</body>
+</html>
